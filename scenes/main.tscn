@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://fw5afdhltort" path="res://assets/image_gallery/bensri/tileset_winter_16x16.png" id="1_o5qli"]
 [ext_resource type="PackedScene" uid="uid://cooows8e4rxi2" path="res://scenes/player.tscn" id="2_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://bhp7wqiqgm1qa" path="res://scenes/house.tscn" id="3_sugp2"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_o5qli"]
 texture = ExtResource("1_o5qli")
@@ -165,3 +166,18 @@ tile_set = SubResource("TileSet_sgp6g")
 
 [node name="Player" parent="." unique_id=1330581242 instance=ExtResource("2_0wfyh")]
 position = Vector2(164, 101)
+
+[node name="House" parent="." unique_id=1072935453 instance=ExtResource("3_sugp2")]
+y_sort_enabled = true
+position = Vector2(527, 120)
+
+[node name="Door" parent="House" index="2" unique_id=1614674146 node_paths=PackedStringArray("teleport")]
+teleport = NodePath("../../Teleport")
+
+[node name="CollisionShape2D" parent="House/Door" index="0" unique_id=775066846]
+position = Vector2(0, 0)
+
+[node name="Teleport" type="Marker2D" parent="." unique_id=1338707125]
+position = Vector2(1300, 200)
+
+[editable path="House"]
