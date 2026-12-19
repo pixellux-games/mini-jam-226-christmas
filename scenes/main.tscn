@@ -20,6 +20,7 @@ position = Vector2(527, 120)
 
 [node name="Door" parent="House" index="2" unique_id=1614674146 node_paths=PackedStringArray("teleport")]
 teleport = NodePath("../../HouseInterior/Spawn")
+camera_area = Rect2(1300, 200, 384, 336)
 
 [node name="CollisionShape2D" parent="House/Door" index="0" unique_id=775066846]
 position = Vector2(0, 0)
@@ -29,6 +30,7 @@ position = Vector2(1300, 200)
 
 [node name="ExitDoor" parent="HouseInterior" index="2" unique_id=913080700 node_paths=PackedStringArray("teleport")]
 teleport = NodePath("../../TeleportOutside")
+camera_area = Rect2(0, 0, 1024, 768)
 
 [node name="TeleportOutside" type="Marker2D" parent="." unique_id=314289509]
 position = Vector2(527, 135)
