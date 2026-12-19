@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://b0uoigcbgcljp"]
+
+[ext_resource type="Script" uid="uid://cipr8q7bflos3" path="res://scenes/present.gd" id="1_td0od"]
+[ext_resource type="Texture2D" uid="uid://bx8drmdmch2vj" path="res://assets/image_gallery/custom_art/present_box.png" id="1_v2viy"]
+[ext_resource type="Texture2D" uid="uid://brob6kcylicuu" path="res://assets/image_gallery/custom_art/present_ribbon.png" id="2_td0od"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jyhfs"]
+size = Vector2(13.5, 9.5)
+
+[node name="Present" type="Area2D" unique_id=897486386]
+script = ExtResource("1_td0od")
+present_colors = Array[Color]([Color(0.8392157, 0.15686275, 0.15686275, 1), Color(0.16470589, 0.6156863, 0.29411766, 1), Color(0.18431373, 0.43529412, 0.8392157, 1), Color(0.5568628, 0.26666668, 0.6784314, 1), Color(0.8784314, 0.3529412, 0.6117647, 1)])
+
+[node name="Box" type="Sprite2D" parent="." unique_id=633349808]
+texture = ExtResource("1_v2viy")
+centered = false
+offset = Vector2(-6, -6)
+
+[node name="Ribbon" type="Sprite2D" parent="." unique_id=246400231]
+texture = ExtResource("2_td0od")
+centered = false
+offset = Vector2(-6, -6)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=666405804]
+position = Vector2(0.5, 2.5)
+shape = SubResource("RectangleShape2D_jyhfs")
