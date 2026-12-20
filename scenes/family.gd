@@ -11,10 +11,17 @@ var lost_time: float = 0.0
 var last_seen_position: Vector2
 var last_known_position: Array[Vector2] = []
 var trail_timer: float = 0.0
+var freeze_time: float = 0.0
 
 func _physics_process(delta: float) -> void:
 	if route == null:
 		return
+	if freeze_time > 0:
+		freeze_time -= delta
+		velocity = Vector2.ZERO
+		return
+	for body in get_node("TouchZone").get_overlapping_bodies():
+		_on_touch(body)
 	var ray = get_node("SightRay")
 	var seen = false
 	for body in get_node("Vision").get_overlapping_bodies():
@@ -62,3 +69,14 @@ func _physics_process(delta: float) -> void:
 	if velocity != Vector2.ZERO:
 		get_node("Vision").rotation = velocity.angle()
 	move_and_slide()
+
+func _on_touch(body: Node2D) -> void:
+	if body.is_in_group("player") and freeze_time <= 0:
+		Game.lives -= 1
+		freeze_time = 2.0
+		body.modulate = Color.RED
+		create_tween().tween_property(body, "modulate", Color.WHITE, 0.3)
+		if Game.lives <= 0:
+			Game.lives = 3
+			Game.score = 0
+			get_tree().call_deferred("reload_current_scene")
