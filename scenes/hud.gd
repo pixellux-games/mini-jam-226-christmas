@@ -14,5 +14,4 @@ func _process(delta: float) -> void:
 		else:
 			get_node("Hearts").get_child(i).texture = empty_heart
 	if Game.time_left <= 0:
-		Game.reset()
-		get_tree().reload_current_scene()
+		get_tree().change_scene_to_file("res://scenes/game_over.tscn")

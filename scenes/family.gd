@@ -77,7 +77,4 @@ func _on_touch(body: Node2D) -> void:
 		body.modulate = Color.RED
 		create_tween().tween_property(body, "modulate", Color.WHITE, 0.3)
 		if Game.lives <= 0:
-			Game.lives = 3
-			Game.score = 0
-			Game.time_left = 180.0
-			get_tree().call_deferred("reload_current_scene")
+			get_tree().call_deferred("change_scene_to_file", "res://scenes/game_over.tscn")
