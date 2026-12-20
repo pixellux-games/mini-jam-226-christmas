@@ -79,4 +79,5 @@ func _on_touch(body: Node2D) -> void:
 		if Game.lives <= 0:
 			Game.lives = 3
 			Game.score = 0
+			Game.time_left = 180.0
 			get_tree().call_deferred("reload_current_scene")

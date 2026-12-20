@@ -4,6 +4,8 @@
 [ext_resource type="PackedScene" uid="uid://cooows8e4rxi2" path="res://scenes/player.tscn" id="2_0wfyh"]
 [ext_resource type="PackedScene" uid="uid://bhp7wqiqgm1qa" path="res://scenes/house.tscn" id="3_sugp2"]
 [ext_resource type="PackedScene" uid="uid://bewyue57gogi5" path="res://scenes/house_interior.tscn" id="4_jyhfs"]
+[ext_resource type="Texture2D" uid="uid://plwrwf2l5gvs" path="res://assets/image_gallery/custom_art/full_heart.png" id="5_tbgi4"]
+[ext_resource type="FontFile" uid="uid://bdmy4mjnwtia5" path="res://assets/fonts/m5x7.ttf" id="6_tefeu"]
 
 [node name="Main" type="Node2D" unique_id=975408812]
 y_sort_enabled = true
@@ -34,6 +36,76 @@ camera_area = Rect2(0, 0, 1024, 768)
 
 [node name="TeleportOutside" type="Marker2D" parent="." unique_id=314289509]
 position = Vector2(527, 135)
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=128116049]
+
+[node name="ColorRect" type="ColorRect" parent="HUD" unique_id=2099948282]
+custom_minimum_size = Vector2(0, 16)
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+color = Color(0, 0, 0, 0.5019608)
+
+[node name="Hearts" type="HBoxContainer" parent="HUD" unique_id=644778877]
+offset_left = 4.0
+offset_right = 108.0
+offset_bottom = 16.0
+size_flags_horizontal = 3
+theme_override_constants/separation = 3
+
+[node name="Heart1" type="TextureRect" parent="HUD/Hearts" unique_id=79942662]
+custom_minimum_size = Vector2(13, 12)
+layout_mode = 2
+texture = ExtResource("5_tbgi4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Heart2" type="TextureRect" parent="HUD/Hearts" unique_id=930455783]
+custom_minimum_size = Vector2(13, 12)
+layout_mode = 2
+texture = ExtResource("5_tbgi4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Heart3" type="TextureRect" parent="HUD/Hearts" unique_id=361126027]
+custom_minimum_size = Vector2(13, 12)
+layout_mode = 2
+texture = ExtResource("5_tbgi4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TimeLabel" type="Label" parent="HUD" unique_id=1954796852]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -79.0
+offset_right = 79.0
+offset_bottom = 16.0
+grow_horizontal = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.78431374, 0.63529414, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.105882354, 0.14117648, 0.2509804, 1)
+theme_override_fonts/font = ExtResource("6_tefeu")
+text = "3:00"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScoreLabel" type="Label" parent="HUD" unique_id=906808728]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -324.0
+offset_right = -4.0
+offset_bottom = 16.0
+grow_horizontal = 0
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.105882354, 0.14117648, 0.2509804, 1)
+theme_override_fonts/font = ExtResource("6_tefeu")
+theme_override_font_sizes/font_size = 16
+text = "Score: 0"
+horizontal_alignment = 2
+vertical_alignment = 1
 
 [editable path="House"]
 [editable path="HouseInterior"]
