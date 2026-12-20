@@ -1,0 +1,181 @@
+[gd_scene format=3 uid="uid://bsjcib5fyergm"]
+
+[ext_resource type="FontFile" uid="uid://bdmy4mjnwtia5" path="res://assets/fonts/m5x7.ttf" id="1_4ignj"]
+[ext_resource type="Script" uid="uid://did88ltpsqy73" path="res://scenes/title.gd" id="1_wosw1"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b3w7a"]
+content_margin_left = 8.0
+content_margin_top = 3.0
+content_margin_right = 8.0
+content_margin_bottom = 3.0
+bg_color = Color(0.3529412, 0.22745098, 0.13333334, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.18039216, 0.10980392, 0.0627451, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ia1n6"]
+bg_color = Color(0.47843137, 0.3137255, 0.19607843, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.18039216, 0.10980392, 0.0627451, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4rr2b"]
+bg_color = Color(0.47843137, 0.3137255, 0.19607843, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.18039216, 0.10980392, 0.0627451, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wosw1"]
+bg_color = Color(0.16470589, 0.11372549, 0.078431375, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.47843137, 0.3137255, 0.19607843, 1)
+
+[node name="Title" type="Control" unique_id=200954250]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wosw1")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1106025796]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.105882354, 0.14117648, 0.2509804, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1276885655]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=714142881]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9490196, 0.7607843, 0.1882353, 1)
+theme_override_colors/font_outline_color = Color(0.47843137, 0.0627451, 0.1254902, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("1_4ignj")
+theme_override_font_sizes/font_size = 32
+text = "Operation: Silent Night"
+horizontal_alignment = 1
+
+[node name="TaglineLabel" type="Label" parent="VBoxContainer" unique_id=38044861]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_4ignj")
+theme_override_font_sizes/font_size = 16
+text = "Decorate the trees. Don't get caught."
+horizontal_alignment = 1
+
+[node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=1776478279]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_hover_color = Color(0.9490196, 0.7607843, 0.1882353, 1)
+theme_override_fonts/font = ExtResource("1_4ignj")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_b3w7a")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ia1n6")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4rr2b")
+text = "Play"
+
+[node name="ControlsButton" type="Button" parent="VBoxContainer" unique_id=815963600]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_hover_color = Color(0.9490196, 0.7607843, 0.1882353, 1)
+theme_override_fonts/font = ExtResource("1_4ignj")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_b3w7a")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ia1n6")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4rr2b")
+text = "Controls"
+
+[node name="ControlsPanel" type="Panel" parent="." unique_id=527162090]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_wosw1")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ControlsPanel" unique_id=1620252724]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 10.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="HeaderLabel" type="Label" parent="ControlsPanel/VBoxContainer" unique_id=575868502]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9490196, 0.7607843, 0.1882353, 1)
+theme_override_colors/font_outline_color = Color(0.18039216, 0.10980392, 0.0627451, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("1_4ignj")
+theme_override_font_sizes/font_size = 32
+text = "Controls"
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="ControlsPanel/VBoxContainer" unique_id=1446453449]
+custom_minimum_size = Vector2(0, 4)
+layout_mode = 2
+
+[node name="MoveLabel" type="Label" parent="ControlsPanel/VBoxContainer" unique_id=1263618419]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_4ignj")
+theme_override_font_sizes/font_size = 16
+text = "Movement: WASD / Arrow Keys"
+horizontal_alignment = 1
+
+[node name="ShootLabel" type="Label" parent="ControlsPanel/VBoxContainer" unique_id=1368866114]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_4ignj")
+theme_override_font_sizes/font_size = 16
+text = "Shoot: Left Click"
+horizontal_alignment = 1
+
+[node name="Spacer2" type="Control" parent="ControlsPanel/VBoxContainer" unique_id=1009091368]
+custom_minimum_size = Vector2(0, 4)
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="ControlsPanel/VBoxContainer" unique_id=1182135571]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_hover_color = Color(0.9490196, 0.7607843, 0.1882353, 1)
+theme_override_fonts/font = ExtResource("1_4ignj")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_b3w7a")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ia1n6")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4rr2b")
+text = "Back"

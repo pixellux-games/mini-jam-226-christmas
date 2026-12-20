@@ -15,7 +15,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="Operation Silent Night"
-run/main_scene="uid://ccqygi4588dr"
+run/main_scene="uid://bsjcib5fyergm"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 
