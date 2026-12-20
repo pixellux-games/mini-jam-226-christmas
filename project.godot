@@ -19,6 +19,10 @@ run/main_scene="uid://ccqygi4588dr"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+Game="*uid://bc7boew6l3khd"
+
 [display]
 
 window/size/viewport_width=320
@@ -31,6 +35,7 @@ window/stretch/scale_mode="integer"
 [gui]
 
 common/auto_focus_strategy=1
+theme/default_font_antialiasing=0
 
 [input]
 

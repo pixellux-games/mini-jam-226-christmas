@@ -1,11 +1,17 @@
 [gd_scene format=3 uid="uid://d134yske5p0qv"]
 
 [ext_resource type="Texture2D" uid="uid://bykqxjo2rnwd" path="res://assets/image_gallery/custom_art/tree.png" id="1_avsvi"]
+[ext_resource type="Script" uid="uid://b4wwq6mlka8ry" path="res://scenes/tree.gd" id="1_qd6xs"]
+[ext_resource type="Texture2D" uid="uid://cl1rx74c3enwx" path="res://assets/image_gallery/custom_art/mini_present_box.png" id="2_viusy"]
+[ext_resource type="Texture2D" uid="uid://cstweyknjubae" path="res://assets/image_gallery/custom_art/mini_present_ribbon.png" id="3_qd6xs"]
+[ext_resource type="FontFile" uid="uid://bdmy4mjnwtia5" path="res://assets/fonts/m5x7.ttf" id="5_ake3r"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vplca"]
 size = Vector2(25, 34)
 
 [node name="Tree" type="StaticBody2D" unique_id=2021163828]
+script = ExtResource("1_qd6xs")
+gift_colors = Array[Color]([Color(0.8392157, 0.15686275, 0.15686275, 1), Color(0.16470589, 0.6156863, 0.29411766, 1), Color(0.18431373, 0.43529412, 0.8392157, 1), Color(0.5568628, 0.26666668, 0.6784314, 1), Color(0.8784314, 0.3529412, 0.6117647, 1)])
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1054782071]
 texture = ExtResource("1_avsvi")
@@ -20,3 +26,58 @@ polygon = PackedVector2Array(3, -31.6, 2.1999998, -32, -1, -32, -1, -31.4, -3.4,
 [node name="CollisionShape2D" type="CollisionShape2D" parent="HitZone" unique_id=872213346]
 position = Vector2(0, -16)
 shape = SubResource("RectangleShape2D_vplca")
+
+[node name="Gifts" type="Node2D" parent="." unique_id=672880951]
+visible = false
+
+[node name="GiftLeft" type="Node2D" parent="Gifts" unique_id=895658445]
+position = Vector2(-10, -1)
+
+[node name="Box" type="Sprite2D" parent="Gifts/GiftLeft" unique_id=2144950834]
+texture = ExtResource("2_viusy")
+centered = false
+offset = Vector2(-3, -4)
+
+[node name="Ribbon" type="Sprite2D" parent="Gifts/GiftLeft" unique_id=751017742]
+texture = ExtResource("3_qd6xs")
+centered = false
+offset = Vector2(-3, -4)
+
+[node name="GiftRight" type="Node2D" parent="Gifts" unique_id=1991989484]
+position = Vector2(10, -1)
+
+[node name="Box" type="Sprite2D" parent="Gifts/GiftRight" unique_id=1385104342]
+texture = ExtResource("2_viusy")
+centered = false
+offset = Vector2(-3, -4)
+
+[node name="Ribbon" type="Sprite2D" parent="Gifts/GiftRight" unique_id=531081584]
+texture = ExtResource("3_qd6xs")
+centered = false
+offset = Vector2(-3, -4)
+
+[node name="GiftFront" type="Node2D" parent="Gifts" unique_id=1149068952]
+position = Vector2(0, 2)
+
+[node name="Box" type="Sprite2D" parent="Gifts/GiftFront" unique_id=1204460832]
+texture = ExtResource("2_viusy")
+centered = false
+offset = Vector2(-3, -4)
+
+[node name="Ribbon" type="Sprite2D" parent="Gifts/GiftFront" unique_id=1865104965]
+texture = ExtResource("3_qd6xs")
+centered = false
+offset = Vector2(-3, -4)
+
+[node name="HitLabel" type="Label" parent="." unique_id=1035780830]
+offset_left = -12.0
+offset_top = -48.0
+offset_right = 12.0
+offset_bottom = -35.0
+theme_override_colors/font_color = Color(1, 0.47843137, 0.101960786, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 0
+theme_override_fonts/font = ExtResource("5_ake3r")
+theme_override_font_sizes/font_size = 16
+text = "0/3"
+horizontal_alignment = 1

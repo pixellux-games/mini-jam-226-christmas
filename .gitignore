@@ -5,5 +5,8 @@
 # Godot temp files from failed saves
 project.godot-*
 
-# Paid asset packs (licensed)
+# Paid asset packs (licensed, credited in CREDITS.md)
 assets/image_gallery/bensri/
+
+# Fonts (licensed, credited in CREDITS.md)
+assets/fonts/
