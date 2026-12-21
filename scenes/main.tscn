@@ -19,25 +19,125 @@ tile_set = ExtResource("1_sugp2")
 [node name="Player" parent="." unique_id=1330581242 instance=ExtResource("2_0wfyh")]
 position = Vector2(164, 101)
 
-[node name="House" parent="." unique_id=1072935453 instance=ExtResource("3_sugp2")]
+[node name="House1" parent="." unique_id=1072935453 instance=ExtResource("3_sugp2")]
 position = Vector2(527, 120)
 
-[node name="Door" parent="House" index="2" unique_id=1614674146 node_paths=PackedStringArray("teleport")]
-teleport = NodePath("../../HouseInterior/Spawn")
+[node name="Door" parent="House1" index="2" unique_id=1614674146 node_paths=PackedStringArray("teleport")]
+teleport = NodePath("../../HouseInterior1/Spawn")
 camera_area = Rect2(1300, 200, 384, 336)
 
-[node name="CollisionShape2D" parent="House/Door" index="0" unique_id=775066846]
+[node name="CollisionShape2D" parent="House1/Door" index="0" unique_id=775066846]
 position = Vector2(0, 0)
 
-[node name="HouseInterior" parent="." unique_id=1221755364 instance=ExtResource("4_jyhfs")]
+[node name="HouseInterior1" parent="." unique_id=1221755364 instance=ExtResource("4_jyhfs")]
 position = Vector2(1300, 200)
 
-[node name="ExitDoor" parent="HouseInterior" index="2" unique_id=913080700 node_paths=PackedStringArray("teleport")]
-teleport = NodePath("../../TeleportOutside")
+[node name="ExitDoor" parent="HouseInterior1" index="2" unique_id=913080700 node_paths=PackedStringArray("teleport")]
+teleport = NodePath("../../TeleportOutside1")
 camera_area = Rect2(0, 0, 1024, 768)
 
-[node name="TeleportOutside" type="Marker2D" parent="." unique_id=314289509]
+[node name="TeleportOutside1" type="Marker2D" parent="." unique_id=314289509]
 position = Vector2(527, 135)
+
+[node name="House2" parent="." unique_id=1053150016 instance=ExtResource("3_sugp2")]
+position = Vector2(756, 252)
+
+[node name="Door" parent="House2" index="2" unique_id=1614674146 node_paths=PackedStringArray("teleport")]
+teleport = NodePath("../../HouseInterior2/Spawn")
+camera_area = Rect2(1800, 200, 384, 336)
+
+[node name="CollisionShape2D" parent="House2/Door" index="0" unique_id=775066846]
+position = Vector2(0, 0)
+
+[node name="HouseInterior2" parent="." unique_id=904853676 instance=ExtResource("4_jyhfs")]
+position = Vector2(1800, 200)
+
+[node name="ExitDoor" parent="HouseInterior2" index="2" unique_id=913080700 node_paths=PackedStringArray("teleport")]
+teleport = NodePath("../../TeleportOutside2")
+camera_area = Rect2(0, 0, 1024, 768)
+
+[node name="TeleportOutside2" type="Marker2D" parent="." unique_id=603945507]
+position = Vector2(756, 272)
+
+[node name="House3" parent="." unique_id=210889478 instance=ExtResource("3_sugp2")]
+position = Vector2(756, 516)
+
+[node name="Door" parent="House3" index="2" unique_id=1614674146 node_paths=PackedStringArray("teleport")]
+teleport = NodePath("../../HouseInterior3/Spawn")
+camera_area = Rect2(2300, 200, 384, 336)
+
+[node name="CollisionShape2D" parent="House3/Door" index="0" unique_id=775066846]
+position = Vector2(0, 0)
+
+[node name="HouseInterior3" parent="." unique_id=1440090761 instance=ExtResource("4_jyhfs")]
+position = Vector2(2300, 200)
+
+[node name="ExitDoor" parent="HouseInterior3" index="2" unique_id=913080700 node_paths=PackedStringArray("teleport")]
+teleport = NodePath("../../TeleportOutside3")
+camera_area = Rect2(0, 0, 1024, 768)
+
+[node name="TeleportOutside3" type="Marker2D" parent="." unique_id=1378721615]
+position = Vector2(756, 536)
+
+[node name="House4" parent="." unique_id=1009137426 instance=ExtResource("3_sugp2")]
+position = Vector2(527, 648)
+
+[node name="Door" parent="House4" index="2" unique_id=1614674146 node_paths=PackedStringArray("teleport")]
+teleport = NodePath("../../HouseInterior4/Spawn")
+camera_area = Rect2(1300, 700, 384, 336)
+
+[node name="CollisionShape2D" parent="House4/Door" index="0" unique_id=775066846]
+position = Vector2(0, 0)
+
+[node name="HouseInterior4" parent="." unique_id=528219787 instance=ExtResource("4_jyhfs")]
+position = Vector2(1300, 700)
+
+[node name="ExitDoor" parent="HouseInterior4" index="2" unique_id=913080700 node_paths=PackedStringArray("teleport")]
+teleport = NodePath("../../TeleportOutside4")
+camera_area = Rect2(0, 0, 1024, 768)
+
+[node name="TeleportOutside4" type="Marker2D" parent="." unique_id=1902658393]
+position = Vector2(527, 668)
+
+[node name="House5" parent="." unique_id=1438646841 instance=ExtResource("3_sugp2")]
+position = Vector2(298, 516)
+
+[node name="Door" parent="House5" index="2" unique_id=1614674146 node_paths=PackedStringArray("teleport")]
+teleport = NodePath("../../HouseInterior5/Spawn")
+camera_area = Rect2(1800, 700, 384, 336)
+
+[node name="CollisionShape2D" parent="House5/Door" index="0" unique_id=775066846]
+position = Vector2(0, 0)
+
+[node name="HouseInterior5" parent="." unique_id=925829792 instance=ExtResource("4_jyhfs")]
+position = Vector2(1800, 700)
+
+[node name="ExitDoor" parent="HouseInterior5" index="2" unique_id=913080700 node_paths=PackedStringArray("teleport")]
+teleport = NodePath("../../TeleportOutside5")
+camera_area = Rect2(0, 0, 1024, 768)
+
+[node name="TeleportOutside5" type="Marker2D" parent="." unique_id=1114513620]
+position = Vector2(298, 536)
+
+[node name="House6" parent="." unique_id=497141439 instance=ExtResource("3_sugp2")]
+position = Vector2(298, 252)
+
+[node name="Door" parent="House6" index="2" unique_id=1614674146 node_paths=PackedStringArray("teleport")]
+teleport = NodePath("../../HouseInterior6/Spawn")
+camera_area = Rect2(2300, 700, 384, 336)
+
+[node name="CollisionShape2D" parent="House6/Door" index="0" unique_id=775066846]
+position = Vector2(0, 0)
+
+[node name="HouseInterior6" parent="." unique_id=82213762 instance=ExtResource("4_jyhfs")]
+position = Vector2(2300, 700)
+
+[node name="ExitDoor" parent="HouseInterior6" index="2" unique_id=913080700 node_paths=PackedStringArray("teleport")]
+teleport = NodePath("../../TeleportOutside6")
+camera_area = Rect2(0, 0, 1024, 768)
+
+[node name="TeleportOutside6" type="Marker2D" parent="." unique_id=829210981]
+position = Vector2(298, 272)
 
 [node name="HUD" type="CanvasLayer" parent="." unique_id=128116049]
 script = ExtResource("5_o6xl0")
@@ -108,5 +208,15 @@ text = "Score: 0"
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[editable path="House"]
-[editable path="HouseInterior"]
+[editable path="House1"]
+[editable path="HouseInterior1"]
+[editable path="House2"]
+[editable path="HouseInterior2"]
+[editable path="House3"]
+[editable path="HouseInterior3"]
+[editable path="House4"]
+[editable path="HouseInterior4"]
+[editable path="House5"]
+[editable path="HouseInterior5"]
+[editable path="House6"]
+[editable path="HouseInterior6"]
