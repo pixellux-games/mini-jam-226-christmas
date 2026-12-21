@@ -1,6 +1,9 @@
 [gd_resource type="TileSet" format=3 uid="uid://ebxdaoadd4af"]
 
 [ext_resource type="Texture2D" uid="uid://fw5afdhltort" path="res://assets/image_gallery/bensri/tileset_winter_16x16.png" id="1_37xnd"]
+[ext_resource type="Texture2D" uid="uid://brk1ksi4h16ao" path="res://assets/image_gallery/custom_art/wood_floor.png" id="2_ghy1n"]
+[ext_resource type="Texture2D" uid="uid://nhvayiwymaqs" path="res://assets/image_gallery/custom_art/wood_wall.png" id="3_c03b5"]
+[ext_resource type="Texture2D" uid="uid://btjtlicx13wsg" path="res://assets/image_gallery/custom_art/wood_corner.png" id="4_g4sdm"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_o5qli"]
 texture = ExtResource("1_37xnd")
@@ -156,6 +159,23 @@ texture = ExtResource("1_37xnd")
 1:14/0 = 0
 2:14/0 = 0
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wqhvx"]
+texture = ExtResource("2_ghy1n")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tbwuq"]
+texture = ExtResource("3_c03b5")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_racf3"]
+texture = ExtResource("4_g4sdm")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
 [resource]
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_o5qli")
+sources/1 = SubResource("TileSetAtlasSource_wqhvx")
+sources/2 = SubResource("TileSetAtlasSource_tbwuq")
+sources/3 = SubResource("TileSetAtlasSource_racf3")
